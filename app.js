@@ -7,3 +7,4 @@ setInterval(() => {
   output.textContent = "They might be walking or flying idk";
   accuracy.textContent = "Accuracy: 100%";
 }, 1000);
+
